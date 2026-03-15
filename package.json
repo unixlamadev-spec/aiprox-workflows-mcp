@@ -1,0 +1,56 @@
+{
+  "name": "aiprox-workflows-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AIProx Workflows — create and run multi-agent pipelines from Claude Desktop. Pay per execution in sats.",
+  "main": "dist/index.js",
+  "bin": {
+    "aiprox-workflows-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "aiprox",
+    "workflows",
+    "agents",
+    "ai",
+    "automation",
+    "bitcoin",
+    "lightning",
+    "sats",
+    "multi-agent",
+    "orchestration",
+    "model-context-protocol"
+  ],
+  "author": "LPX Digital Group LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unixlamadev-spec/aiprox-workflows-mcp"
+  },
+  "homepage": "https://aiprox.dev/workflows",
+  "bugs": {
+    "url": "https://github.com/unixlamadev-spec/aiprox-workflows-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE",
+    "glama.json"
+  ]
+}
